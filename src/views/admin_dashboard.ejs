@@ -1,0 +1,32 @@
+<%
+  const title = "Admin — PMC Anaesthesia";
+  const active = "";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Admin Dashboard</div>
+        <h1 class="h1">Manage Content</h1>
+        <p class="sub">Add or update Faculty, Publications, Posts, Notices, Procedures, and site content such as About and Footer text.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="/admin/posts">Posts</a>
+          <a class="btn primary" href="/admin/notices">Notices</a>
+          <a class="btn primary" href="/admin/publications">Publications</a>
+          <a class="btn primary" href="/admin/faculty">Faculty</a>
+          <a class="btn primary" href="/admin/procedures">Procedures</a>
+          <a class="btn primary" href="/admin/site_settings">Site Content</a>
+        </div>
+        <div style="height:14px"></div>
+        <form method="post" action="/admin/logout">
+          <button class="btn" type="submit">Logout</button>
+        </form>
+        <div style="height:10px"></div>
+        <div class="small">Logged in as <span class="pill"><%= adminUsername %></span></div>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

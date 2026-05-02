@@ -1,0 +1,42 @@
+<%
+  const title = "Faculty — PMC Anaesthesia";
+  const active = "faculty";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Our Team</div>
+        <h1 class="h1">Medical Leadership & Faculty</h1>
+        <p class="sub">Experienced consultants and faculty working collaboratively to ensure safe and compassionate care.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="grid">
+        <% faculty.forEach(f => { %>
+          <div class="item">
+            <% if (f.photo_path) { %>
+              <div class="media" style="margin-bottom:12px">
+                <img src="<%= f.photo_path %>" alt="<%= f.name %>" />
+              </div>
+            <% } %>
+            <h3><%= f.name %></h3>
+            <div class="meta"><%= f.title || "" %></div>
+            <div class="small" style="margin-top:10px">
+              <%= f.degrees || "" %><%= f.role ? " · " + f.role : "" %>
+            </div>
+            <% if (f.bio) { %>
+              <div class="small" style="margin-top:10px"><%= f.bio %></div>
+            <% } %>
+          </div>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

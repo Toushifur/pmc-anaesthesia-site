@@ -1,0 +1,401 @@
+{
+  "admin_users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "$2a$10$rQYaC0ataXDzSpWBF1WjbOfrXgqZvqcD6WCDWDVOiXGdt/IWi9ZA.",
+      "created_at": "2026-05-01T19:36:15.486Z"
+    }
+  ],
+  "faculty": [
+    {
+      "id": 1,
+      "name": "Dr. Nusrat Hossain",
+      "title": "Associate Professor & Head of Department",
+      "degrees": "MBBS, MD (Anaesthesiology)",
+      "role": "Head of Department",
+      "bio": "Leads clinical, academic, and administrative functions with a commitment to excellence in patient care and postgraduate medical education.",
+      "photo_path": null,
+      "featured": true,
+      "created_at": "2026-05-01T19:36:15.486Z",
+      "updated_at": "2026-05-01T19:36:15.486Z"
+    },
+    {
+      "id": 2,
+      "name": "Prof. A.K. Beg",
+      "title": "Chief Consultant",
+      "degrees": "MBBS, FCPS (Anaesthesiology)",
+      "role": "Chief Consultant",
+      "bio": "Senior consultant providing leadership in complex perioperative and critical care services.",
+      "photo_path": null,
+      "featured": true,
+      "created_at": "2026-05-01T19:36:15.486Z",
+      "updated_at": "2026-05-01T19:36:15.486Z"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Farhana Rahman",
+      "title": "Consultant Anaesthesiologist",
+      "degrees": "MBBS, FCPS (Anaesthesiology)",
+      "role": "Regional Anesthesia Specialist",
+      "bio": "Experienced in ultrasound-guided nerve blocks and multimodal pain management for orthopedic and ambulatory surgery.",
+      "photo_path": "/uploads/mateo-hernandez-reyes-bgbldm77t0m-unsplash-1777717087464.jpg",
+      "featured": true,
+      "created_at": "2026-05-03T08:00:00.000Z",
+      "updated_at": "2026-05-03T08:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Tanvir Ahmed",
+      "title": "Senior Consultant",
+      "degrees": "MBBS, DA, ABDM",
+      "role": "Critical Care Lead",
+      "bio": "Leads ICU and perioperative teams with a focus on advanced monitoring, sepsis care, and ventilator management.",
+      "photo_path": "/uploads/jannes-jacobs-cmhcqepshqu-unsplash-1777717123463.jpg",
+      "featured": true,
+      "created_at": "2026-05-03T08:05:00.000Z",
+      "updated_at": "2026-05-03T08:05:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Sajjad Ali",
+      "title": "Consultant",
+      "degrees": "MBBS, MD (Pain Medicine)",
+      "role": "Acute Pain Service",
+      "bio": "Delivers expert perioperative analgesia, including epidurals, PCA, and enhanced recovery protocols.",
+      "photo_path": "/uploads/jannes-jacobs-cmhcqepshqu-unsplash-1777717137927.jpg",
+      "featured": false,
+      "created_at": "2026-05-03T08:10:00.000Z",
+      "updated_at": "2026-05-03T08:10:00.000Z"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Laila Chowdhury",
+      "title": "Consultant Anaesthesiologist",
+      "degrees": "MBBS, FCPS (Anaesthesiology)",
+      "role": "Pediatric Anesthesia",
+      "bio": "Specializes in safe, family-centered anesthesia for neonates, infants, and children undergoing elective and emergency surgery.",
+      "photo_path": "/uploads/antonio-zarza-d-hyjnfs0am-unsplash-1777717199354.jpg",
+      "featured": true,
+      "created_at": "2026-05-03T08:15:00.000Z",
+      "updated_at": "2026-05-03T08:15:00.000Z"
+    },
+    {
+      "id": 7,
+      "name": "Dr. Imran Hasan",
+      "title": "Consultant",
+      "degrees": "MBBS, MD (Anaesthesiology)",
+      "role": "Anesthesia Quality Lead",
+      "bio": "Drives patient safety programs, checklist-based anesthesia protocols, and outcomes reporting across the department.",
+      "photo_path": "/uploads/antonio-zarza-d-hyjnfs0am-unsplash-1777717075560.jpg",
+      "featured": false,
+      "created_at": "2026-05-03T08:20:00.000Z",
+      "updated_at": "2026-05-03T08:20:00.000Z"
+    },
+    {
+      "id": 8,
+      "name": "Dr. Rukaiya Sultana",
+      "title": "Consultant Anaesthesiologist",
+      "degrees": "MBBS, FCPS (Anaesthesiology)",
+      "role": "Obstetric Anesthesia",
+      "bio": "Expert in labor analgesia, cesarean anesthesia, and safe maternal care for high-risk obstetric patients.",
+      "photo_path": "/uploads/mateo-hernandez-reyes-g-1t9ecl5ic-unsplash-1777717267352.jpg",
+      "featured": true,
+      "created_at": "2026-05-03T08:25:00.000Z",
+      "updated_at": "2026-05-03T08:25:00.000Z"
+    },
+    {
+      "id": 9,
+      "name": "Dr. Mahbubur Rahman",
+      "title": "Consultant",
+      "degrees": "MBBS, MD (Anaesthesiology)",
+      "role": "Cardiac Anesthesia",
+      "bio": "Manages anesthesia for cardiac, vascular, and thoracic procedures using goal-directed hemodynamics.",
+      "photo_path": "/uploads/mateo-hernandez-reyes-bgbldm77t0m-unsplash-1777717234811.jpg",
+      "featured": false,
+      "created_at": "2026-05-03T08:30:00.000Z",
+      "updated_at": "2026-05-03T08:30:00.000Z"
+    },
+    {
+      "id": 10,
+      "name": "Dr. Nadia Karim",
+      "title": "Consultant",
+      "degrees": "MBBS, DA",
+      "role": "Ambulatory Anesthesia",
+      "bio": "Focuses on same-day surgery pathways, rapid recovery anesthesia, and patient education for outpatient procedures.",
+      "photo_path": "/uploads/abraham-popocatl-6aomtw8ojbo-unsplash-1777717302198.jpg",
+      "featured": true,
+      "created_at": "2026-05-03T08:35:00.000Z",
+      "updated_at": "2026-05-03T08:35:00.000Z"
+    },
+    {
+      "id": 11,
+      "name": "Dr. Selim Chowdhury",
+      "title": "Consultant",
+      "degrees": "MBBS, FCPS (Anaesthesiology)",
+      "role": "Emergency Anesthesia",
+      "bio": "Provides rapid anesthesia care for trauma, emergency surgery, and resuscitation in high-pressure settings.",
+      "photo_path": "/uploads/cesar-badilla-miranda-6cvsfhmnkqy-unsplash-1777717063520.jpg",
+      "featured": false,
+      "created_at": "2026-05-03T08:40:00.000Z",
+      "updated_at": "2026-05-03T08:40:00.000Z"
+    },
+    {
+      "id": 12,
+      "name": "Dr. Nafisa Akter",
+      "title": "Consultant",
+      "degrees": "MBBS, FCPS (Anaesthesiology)",
+      "role": "Regional & Recovery Care",
+      "bio": "Specializes in advanced regional anesthesia, opioid-sparing recovery, and interdisciplinary perioperative planning.",
+      "photo_path": "/uploads/richard-catabay-05khy7aycp8-unsplash-1777717097925.jpg",
+      "featured": false,
+      "created_at": "2026-05-03T08:45:00.000Z",
+      "updated_at": "2026-05-02T20:09:00.469Z"
+    }
+  ],
+  "publications": [],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Welcome to Anaesthesia, Analgesia & Critical Care",
+      "slug": "welcome",
+      "excerpt": "Advancing patient safety through precision, compassion & clinical excellence.",
+      "body": "The Department of Anaesthesia, Analgesia & Critical Care Medicine at Popular Medical College & Hospital is committed to delivering the highest standards of perioperative care, pain management, and intensive care medicine in Bangladesh.\r\n\r\nWe focus on evidence-based protocols, ultrasound-guided regional techniques, and training the next generation of specialists.",
+      "cover_image_path": "/uploads/jannes-jacobs-cmhcqepshqu-unsplash-1777717137927.jpg",
+      "video_path": null,
+      "published_at": "2026-05-01T19:36:15.486Z",
+      "created_at": "2026-05-01T19:36:15.486Z",
+      "updated_at": "2026-05-02T10:18:57.968Z"
+    },
+    {
+      "id": 2,
+      "title": "Be a doctor, not a propofol technician",
+      "slug": "be-a-doctor-not-a-propofol-technician",
+      "excerpt": "Anesthesiologists must master all medical aspects before, during, and after surgery, not just injection and airway techniques.",
+      "body": "Be a doctor, not a propofol technician. Prior to my anesthesia training, my advisor told me, “In a few weeks I can teach you how to inject the Pentothal, put in an endotracheal tube, and turn on the isoflurane. That would seem to be the essence of anesthesia practice, but you must become more than a technician. You’re a physician who must become expert in all aspects of medical care before, during, and after a surgical procedure.” Anesthesiologists are tasked with the screening and evaluation of their patients prior to surgery, with keeping their patients safe during surgery, and with treating all medical problems immediately following the anesthetic care and surgery. You learn to inject propofol and intubate a patient in the first few months, but it’s a lifetime journey to master the medical aspects of evaluating and treating the heart, lungs, brain, kidneys and vital signs during anesthesia care. At Stanford our department is called the Department of Anesthesiology, Perioperative, and Pain Medicine. The goal is to be a perioperative (“around the time of operation”) doctor, not a technician.",
+      "cover_image_path": "/uploads/antonio-zarza-d-hyjnfs0am-unsplash-1777717199354.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:19:59.366Z"
+    },
+    {
+      "id": 3,
+      "title": "Always think Airway-Breathing-Circulation",
+      "slug": "always-think-airway-breathing-circulation",
+      "excerpt": "In anesthesia emergencies, airway and breathing must be controlled first, before circulation.",
+      "body": "Always think Airway-Breathing-Circulation, or A-B-C. When emergencies or complications occur in anesthesia care during induction, during surgery, or after surgery, always think Airway-Breathing-Circulation in that order. Other medical professionals may become fixated in abnormal heart rhythms or in ACLS protocols, but you’re an airway expert, and you must assure airway and breathing are controlled. The notion of C-A-B, short for Chest Compressions-Airway-Breathing—in that order—is pertinent for Basic Life Support responders in out of hospital cardiac arrest, but has no place in the operating room. I recommend copies of the Stanford Emergency Manual be present in your operating room suites, on your Code Blue carts, and in your Post Anesthesia Care Unit (PACU) to guide A-B-C care.",
+      "cover_image_path": "/uploads/mateo-hernandez-reyes-bgbldm77t0m-unsplash-1777717234811.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:20:34.849Z"
+    },
+    {
+      "id": 4,
+      "title": "The endotracheal tube is your friend",
+      "slug": "the-endotracheal-tube-is-your-friend",
+      "excerpt": "Secure the airway with an endotracheal tube in emergencies, because it is the anesthesiologist’s best friend.",
+      "body": "The endotracheal tube is your friend. You’re trained as an airway expert, and you’re an expert in the placement of breathing tubes into the trachea. If your patient has an airway complication, a breathing complication, or a cardiac complication during or after surgery and anesthesia, it’s your job to assure the airway is secure. Bag-mask ventilation and laryngeal mask airways are part of your armamentarium, but if it’s an emergency, you’re an expert in the placement of endotracheal tubes. Secure the airway with an ET tube. The ET tube is your friend.",
+      "cover_image_path": "/uploads/mateo-hernandez-reyes-g-1t9ecl5ic-unsplash-1777717267352.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:21:07.392Z"
+    },
+    {
+      "id": 5,
+      "title": "Use a video laryngoscope for difficult intubation",
+      "slug": "use-a-video-laryngoscope-for-difficult-intubation",
+      "excerpt": "When intubation may be difficult, use a video laryngoscope on the first attempt.",
+      "body": "If you think an endotracheal intubation might be difficult, use a video laryngoscope on the first attempt. This is a corollary of Commandment #3. For routine intubation, a traditional laryngoscope such as a Miller #2 or a Mac #3 is adequate most of the time, but in an emergency, a difficult airway, a re-intubation, a bloody airway, or in a hypoxic patient, utilize a videoscope for your first look. The video laryngoscope is the finest invention in anesthesia practice in the past twenty-five years. Use it.",
+      "cover_image_path": "/uploads/abraham-popocatl-6aomtw8ojbo-unsplash-1777717302198.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:21:42.216Z"
+    },
+    {
+      "id": 6,
+      "title": "Choose the simplest anesthesia technique possible",
+      "slug": "choose-the-simplest-anesthesia-technique-possible",
+      "excerpt": "The simplest anesthesia technique that works for patient, surgeon, and anesthesiologist is usually best.",
+      "body": "Choose the simplest anesthesia technique possible. The KISS Principle states, “Keep It Simple Stupid.” There are a myriad of options during intraoperative anesthesia care. The simplest technique that works for all three parties (the surgeon, the anesthesiologist, and the patient) is the advisable technique. As an example, for a carpal tunnel surgery at the wrist, options include local anesthesia with intravenous sedation, a Bier block (intravenous regional anesthetic) with or without intravenous sedation, general anesthesia with propofol/sevoflurane with the airway management by a face mask, LMA, or an endotracheal tube, or an ultrasound-guided regional infraclavicular nerve block without or with sedation/general anesthesia. Discussions with the surgeon and the patient reveal the patient wants to be asleep, and the surgeon is happy to inject local anesthesia into the wrist. The simplest technique will then be intravenous sedation (with IV or vapor general anesthesia as a backup), along with local anesthesia infiltration by the surgeon.",
+      "cover_image_path": "/uploads/richard-catabay-05khy7aycp8-unsplash-1777717330814.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:22:10.839Z"
+    },
+    {
+      "id": 7,
+      "title": "Minimize intravenous narcotics",
+      "slug": "minimize-intravenous-narcotics",
+      "excerpt": "Use local anesthesia and nerve blocks to reduce IV narcotics and improve postoperative recovery.",
+      "body": "Minimize intravenous narcotics. Surgery hurts, and most patients will have some degree of pain postoperatively. The simplest way to block postoperative pain is with local anesthetics, either by infiltration of the surgical site by the surgeon or by a nerve block administered by the anesthesiologist. Minimizing IV narcotics is an important strategy to decrease nausea, vomiting, and sedation in the immediate postoperative period. For certain surgeries, local anesthesia cannot blunt all the surgical pain, and some degree of intravenous narcotics are necessary. My advice, based on 40 years of personally administering over 30,000 anesthetics of every type: minimize the narcotic doses and administer your final dose of IV narcotic 45-60 minutes prior to the end of a general anesthetic. With this approach your patients will wake comfortably without undue sedation or excessive nausea. I recommend sevoflurane—an easy to use, rapid onset, rapid offset inhaled vapor with negligible side effects—as the primary anesthetic, and I recommend ventilating away the sevoflurane at the conclusion of the surgery to effect wakefulness.",
+      "cover_image_path": "/uploads/jannes-jacobs-cmhcqepshqu-unsplash-1777717123463.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:18:43.565Z"
+    },
+    {
+      "id": 8,
+      "title": "Wake up patients in the operating room",
+      "slug": "wake-up-patients-in-the-operating-room",
+      "excerpt": "Extubate patients awake in the OR to reduce airway risk and ensure safe emergence.",
+      "body": "Wake up patients in the operating room, and extubate them awake. When I began in private practice 38 years ago, my mentor told me, “Always extubate your patients awake,” and I’ve found that advice to be valid. The most reliable way to avoid airway, breathing, and cardiac disasters in anesthesia is to awaken your patients in the operating room, where you have all your monitors, airway equipment, and medications immediately at hand. Rapid wake-up anesthesia techniques are preferred by surgeons in craniotomies, carotid endarterectomies, facelifts, rhinoplasties, laparoscopies, thoracic surgeries, arthroscopies, and pediatric surgeries. I can’t name a surgery where it’s preferable for the patient to be asleep or unconscious on arrival to the PACU. Based on decades of experience in expert witness consultation regarding airway disasters in malpractice litigation, I believe you’re less likely to have an airway complication if you extubate your patients awake. Bringing a patient to the PACU still under general anesthesia passes on the responsibility of awakening the patient to the PACU nurse, who has nursing skills but lacks the expertise of an anesthesiologist. Don’t bring unconscious patients to the PACU with an ET tube, LMA, or an oral airway in place. Your patient isn’t just paying you to put them to sleep, but to wake them up as well. Learn how to wake patients promptly. Don’t succumb to production pressure or surgeon disgust that you are lingering in the operating room for an extra 5 or 10 minutes after surgical closure while you wake the patient. You’ve been watching the surgeon(s) operate for hours. They can watch you for a short period of time while you supervise the safe landing of the anesthesia plane.",
+      "cover_image_path": "/uploads/mateo-hernandez-reyes-bgbldm77t0m-unsplash-1777717087464.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:18:07.579Z"
+    },
+    {
+      "id": 9,
+      "title": "If you’re considering placing an arterial line, do so",
+      "slug": "if-youre-considering-placing-an-arterial-line-do-so",
+      "excerpt": "Arterial lines provide continuous pressure monitoring and rapid blood gas analysis for high-risk patients.",
+      "body": "If you’re considering placing an arterial line, do so. In a hospital setting, some surgical procedures routinely require minute-to-minute monitoring of the arterial pressure, which requires an arterial line. Examples include craniotomies, chest surgeries, open heart surgeries, major vascular surgeries, or emergency trauma surgeries. In addition, some patients are sick enough to require minute-to-minute monitoring of their arterial pressure, which mandates an arterial line. Examples include patients in any form of shock, patients with serious respiratory or cardiac disease, or patients undergoing extremely long durations of anesthesia. An arterial line is an outstanding monitor, benefiting you with continuous information regarding hypotension or hypertension, and enabling you to treat these changes immediately. An arterial line enables you to draw an arterial blood gas at any time, which allows you to treat blood gas abnormalities immediately. An arterial line also enables you to draw any blood test at any time, bringing the full power of your hospital laboratory into your operating room. Arterial lines are not difficult to insert into the radial artery, yet frequent application of this technology is often confined to anesthesia specialists in the cardiac, neuro, trauma, and vascular subspecialties. All anesthesiologists need to retain the skills to quickly place an art line. The benefit/risk ratio is high. You’ll rarely regret placing an art line after you’ve done so.",
+      "cover_image_path": "/uploads/antonio-zarza-d-hyjnfs0am-unsplash-1777717075560.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:17:55.602Z"
+    },
+    {
+      "id": 10,
+      "title": "Vigilance is the anesthesiologist’s motto",
+      "slug": "vigilance-is-the-anesthesiologists-motto",
+      "excerpt": "Anesthesia is 99% boredom and 1% panic, so constant vigilance is essential.",
+      "body": "The motto of the American Society of Anesthesiologists is a single word: Vigilance. The practice of anesthesia has been described as 99% boredom and 1% panic, but we must always remain vigilant. We’re the guardians of the vital signs of heart rate, blood pressure, oxygen saturation, respiratory rate, and temperature. Constant vigilance to the audible tone of the pulse oximeter, the visual tracing of the end-tidal CO2 square wave, and the latest blood pressure reading are the hallmarks of minute-to-minute anesthesia management. Your anesthesia monitors have audible alarms. Never disable or silence the alarm tones. Always remain vigilant.",
+      "cover_image_path": "/uploads/cesar-badilla-miranda-6cvsfhmnkqy-unsplash-1777717063520.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:17:43.596Z"
+    },
+    {
+      "id": 11,
+      "title": "Don’t be an a–hole",
+      "slug": "dont-be-an-a-hole",
+      "excerpt": "Be kind to nurses, surgeons, and patients, and always put the patient’s interest first.",
+      "body": "Don’t be an a–hole. Be kind to nurses, surgeons, and patients. Just because you went to school until you were thirty years old or longer, you’re not entitled to condescend to those around you. Nurses are your co-workers and allies. Surgeons are necessary—no one comes to an operating room to have anesthesia without surgery. Without surgeons meeting the patients via their clinics, you wouldn’t have anyone to anesthetize. Honor your patients above all. Whenever you’re making a clinical decision, first do whatever is in the best interest of your patient.",
+      "cover_image_path": "/uploads/navy-medicine-obfbvd2unna-unsplash-1777716959717.jpg",
+      "video_path": null,
+      "published_at": "2026-05-02T00:00:00.000Z",
+      "created_at": "2026-05-02T00:00:00.000Z",
+      "updated_at": "2026-05-02T10:15:59.751Z"
+    }
+  ],
+  "notices": [],
+  "procedures": [],
+  "newsletter_subscribers": [
+    {
+      "id": 1,
+      "email": "md.toushifur.rahman@gmail.com",
+      "created_at": "2026-05-02T20:13:51.018Z"
+    }
+  ],
+  "site_settings": [
+    {
+      "id": 1,
+      "section": "about",
+      "key": "about_title",
+      "value": "About the Department",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "section": "about",
+      "key": "about_subtext",
+      "value": "The Department of Anaesthesia, Analgesia & Critical Care Medicine at Popular Medical College & Hospital delivers safe, effective, and compassionate perioperative and critical care across all surgical specialties — from routine procedures to complex interventions.",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "section": "about",
+      "key": "about_feature_1_title",
+      "value": "Clinical Excellence",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "section": "about",
+      "key": "about_feature_1_text",
+      "value": "Evidence-based protocols, vigilant monitoring, and continuous quality improvement.",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "section": "about",
+      "key": "about_feature_2_title",
+      "value": "Training & Innovation",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "section": "about",
+      "key": "about_feature_2_text",
+      "value": "Ultrasound-guided regional techniques, structured teaching, and skill development for future specialists.",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "section": "footer",
+      "key": "footer_title",
+      "value": "Department of Anaesthesia, Analgesia & Critical Care Medicine",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "section": "footer",
+      "key": "footer_tagline",
+      "value": "Advancing patient safety through precision, compassion & clinical excellence.",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "section": "footer",
+      "key": "footer_location",
+      "value": "Popular Medical College & Hospital · Dhaka, Bangladesh",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "section": "footer",
+      "key": "footer_email",
+      "value": "pmchanaesthesia@gmail.com",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "section": "footer",
+      "key": "footer_phone",
+      "value": "+8801896022363",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "section": "footer",
+      "key": "footer_address",
+      "value": "House # 25, Road # 2, Dhanmondi\nDhaka - 1205, Bangladesh",
+      "created_at": "2026-05-03T00:00:00.000Z",
+      "updated_at": "2026-05-03T00:00:00.000Z"
+    }
+  ],
+  "_meta": {
+    "created_at": "2026-05-01T19:36:15.371Z"
+  }
+}

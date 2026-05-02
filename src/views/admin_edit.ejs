@@ -1,0 +1,71 @@
+<%
+  const title = "Admin — " + basePath + (item ? " #" + item.id : " (New)");
+  const active = "";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Admin</div>
+        <h1 class="h1"><%= item ? "Edit" : "Create" %> <span style="text-transform:capitalize"><%= basePath %></span></h1>
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px">
+          <a class="btn" href="/admin/<%= basePath %>">Back to list</a>
+          <a class="btn" href="/admin">Dashboard</a>
+        </div>
+
+        <% if (error) { %>
+          <div class="error"><%= error %></div>
+        <% } %>
+
+        <form method="post" enctype="multipart/form-data" action="<%= item ? '/admin/' + basePath + '/' + item.id : '/admin/' + basePath + '/new' %>">
+          <div class="form-row">
+            <% fields.forEach((f, idx) => { %>
+              <div style="<%= (fields.length % 2 === 1 && idx === fields.length - 1) ? 'grid-column: 1 / -1' : '' %>">
+                <div class="label"><%= f %></div>
+                <% if (f === 'featured') { %>
+                  <label style="display:flex; align-items:center; gap:8px">
+                    <input type="checkbox" name="<%= f %>" value="true" <%= item && item[f] ? 'checked' : '' %> />
+                    <span>Feature on homepage</span>
+                  </label>
+                <% } else if (f === 'body' || f === 'bio' || f === 'details' || f === 'summary' || f === 'excerpt' || f === 'value') { %>
+                  <textarea name="<%= f %>"><%= item && item[f] ? item[f] : '' %></textarea>
+                <% } else { %>
+                  <input name="<%= f %>" value="<%= item && item[f] ? item[f] : '' %>" />
+                <% } %>
+              </div>
+            <% }) %>
+          </div>
+
+          <% if (fileFields && fileFields.length) { %>
+            <div style="height:12px"></div>
+            <div class="card pad" style="background:rgba(255,255,255,.55)">
+              <div style="font-weight:750; margin-bottom:10px">Uploads</div>
+              <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+                <% fileFields.forEach(ff => { %>
+                  <div class="item" style="box-shadow:none">
+                    <div class="label"><%= ff %></div>
+                    <input type="file" name="<%= ff %>" />
+                    <% if (item && item[ff]) { %>
+                      <div class="small" style="margin-top:8px">
+                        Current: <a href="<%= item[ff] %>" target="_blank" rel="noreferrer"><%= item[ff] %></a>
+                      </div>
+                    <% } %>
+                  </div>
+                <% }) %>
+              </div>
+              <div class="small" style="margin-top:10px">
+                Tip: For videos, upload MP4 when possible.
+              </div>
+            </div>
+          <% } %>
+
+          <div style="height:12px"></div>
+          <button class="btn primary" type="submit">Save</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

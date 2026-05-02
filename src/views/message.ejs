@@ -1,0 +1,18 @@
+<%
+  const active = "";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container" style="width:min(720px, 92vw)">
+      <div class="card pad">
+        <div class="kicker">PMC Anaesthesia</div>
+        <h1 class="h1"><%= title %></h1>
+        <p class="sub"><%= message %></p>
+        <a class="btn primary" href="<%= backHref || '/' %>">Continue</a>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

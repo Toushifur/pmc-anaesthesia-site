@@ -1,0 +1,35 @@
+<%
+  const title = "Admin Login — PMC Anaesthesia";
+  const active = "";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container" style="width:min(620px, 92vw)">
+      <div class="card pad">
+        <div class="kicker">Admin</div>
+        <h1 class="h1">Login</h1>
+        <p class="sub">Use your admin credentials to manage site content.</p>
+        <% if (error) { %>
+          <div class="error"><%= error %></div>
+        <% } %>
+        <form method="post" action="/admin/login">
+          <div class="form-row">
+            <div>
+              <div class="label">Username</div>
+              <input name="username" placeholder="admin" required />
+            </div>
+            <div>
+              <div class="label">Password</div>
+              <input name="password" type="password" placeholder="••••••••" required />
+            </div>
+          </div>
+          <div style="height:12px"></div>
+          <button class="btn primary" type="submit">Login</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

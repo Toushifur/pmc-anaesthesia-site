@@ -1,0 +1,42 @@
+<%
+  const title = "Notices — PMC Anaesthesia";
+  const active = "notices";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Department</div>
+        <h1 class="h1">Notices</h1>
+        <p class="sub">Official notices and important information.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="grid">
+        <% notices.forEach(n => { %>
+          <div class="item">
+            <div class="pill"><%= n.published_at ? new Date(n.published_at).toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }) : '' %></div>
+            <h3 style="margin-top:10px"><%= n.title %></h3>
+            <div class="small" style="margin-top:10px; white-space:pre-line"><%= (n.body || "").slice(0, 300) %><%= (n.body || "").length > 300 ? "…" : "" %></div>
+            <% if (n.attachment_path) { %>
+              <div style="margin-top:10px">
+                <a class="btn primary" href="<%= n.attachment_path %>" target="_blank" rel="noreferrer">Attachment</a>
+              </div>
+            <% } %>
+          </div>
+        <% }) %>
+      </div>
+      <% if (notices.length === 0) { %>
+        <div class="card pad">
+          <div class="small">No notices yet. Admin can add notices from the dashboard.</div>
+        </div>
+      <% } %>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

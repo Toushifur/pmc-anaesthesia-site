@@ -1,0 +1,64 @@
+<%
+  const title = "Admin — " + basePath;
+  const active = "";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Admin</div>
+        <h1 class="h1" style="text-transform:capitalize"><%= basePath %></h1>
+        <p class="sub">Create, edit, or delete items.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn primary" href="/admin/<%= basePath %>/new">New</a>
+          <a class="btn" href="/admin">Back to dashboard</a>
+        </div>
+        <div style="height:14px"></div>
+
+        <div style="overflow:auto">
+          <table class="table">
+            <thead>
+              <tr>
+                <th style="width:80px">ID</th>
+                <% fields.slice(0, 3).forEach(f => { %>
+                  <th><%= f %></th>
+                <% }) %>
+                <% if (basePath === 'faculty') { %>
+                  <th style="width:100px">Featured</th>
+                <% } %>
+                <th style="width:220px">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% items.forEach(it => { %>
+                <tr>
+                  <td><%= it.id %></td>
+                  <% fields.slice(0, 3).forEach(f => { %>
+                    <td><%= (it[f] ?? "").toString().slice(0, 120) %><%= (it[f] ?? "").toString().length > 120 ? "…" : "" %></td>
+                  <% }) %>
+                  <% if (basePath === 'faculty') { %>
+                    <td><%= it.featured ? '✓' : '' %></td>
+                  <% } %>
+                  <td>
+                    <div class="actions">
+                      <a class="btn" href="/admin/<%= basePath %>/<%= it.id %>">Edit</a>
+                      <form method="post" action="/admin/<%= basePath %>/<%= it.id %>/delete" onsubmit="return confirm('Delete this item?')">
+                        <button class="btn danger" type="submit">Delete</button>
+                      </form>
+                    </div>
+                  </td>
+                </tr>
+              <% }) %>
+              <% if (items.length === 0) { %>
+                <tr><td colspan="<%= basePath === 'faculty' ? '6' : '5' %>" class="small">No items yet.</td></tr>
+              <% } %>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

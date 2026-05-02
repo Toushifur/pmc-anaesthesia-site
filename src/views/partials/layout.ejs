@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= title || "PMC Anaesthesia" %></title>
+    <link rel="stylesheet" href="/static/styles.css?v=2" />
+  </head>
+  <body>
+    <div class="nav">
+      <div class="container nav-inner">
+        <a class="brand" href="/">
+          <span class="brand-mark">
+            <img src="/static/logo.png" alt="Popular Medical College logo" onerror="this.parentElement.classList.add('fallback'); this.remove();" />
+            <span class="brand-badge"></span>
+          </span>
+          <span>PMC Anaesthesia</span>
+        </a>
+        <nav class="menu">
+          <a href="/" class="<%= active === 'home' ? 'active' : '' %>">Home</a>
+          <a href="/about" class="<%= active === 'about' ? 'active' : '' %>">About</a>
+          <a href="/faculty" class="<%= active === 'faculty' ? 'active' : '' %>">Faculty</a>
+          <a href="/publications" class="<%= active === 'publications' ? 'active' : '' %>">Publications</a>
+          <a href="/posts" class="<%= active === 'posts' ? 'active' : '' %>">Posts</a>
+          <a href="/notices" class="<%= active === 'notices' ? 'active' : '' %>">Notices</a>
+          <a href="/procedures" class="<%= active === 'procedures' ? 'active' : '' %>">Procedures</a>
+          <a href="/contact" class="<%= active === 'contact' ? 'active' : '' %>">Contact</a>
+          <a class="btn" href="/admin">Admin</a>
+        </nav>
+      </div>
+    </div>
+
+    <main>
+      <%- body %>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <div class="brand" style="margin-bottom:8px">
+            <span class="brand-badge"></span>
+            <span>Department of Anaesthesia, Analgesia & Critical Care Medicine</span>
+          </div>
+          <div class="small">
+            Advancing patient safety through precision, compassion & clinical excellence.<br />
+            Popular Medical College & Hospital · Dhaka, Bangladesh
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:750; margin-bottom:8px">Contact</div>
+          <div class="small">
+            <div><a href="mailto:pmchanaesthesia@gmail.com">pmchanaesthesia@gmail.com</a></div>
+            <div style="white-space:pre-line">House # 25, Road # 2, Dhanmondi
+Dhaka - 1205, Bangladesh</div>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:750; margin-bottom:8px">Social</div>
+          <div class="small">
+            <div><a href="https://facebook.com/" target="_blank" rel="noreferrer">Facebook</a></div>
+            <div><a href="https://youtube.com/" target="_blank" rel="noreferrer">YouTube</a></div>
+          </div>
+        </div>
+      </div>
+      <div class="container" style="margin-top:16px">
+        <div class="small">© <%= new Date().getFullYear() %> Popular Medical College & Hospital — Anaesthesia Department</div>
+      </div>
+    </footer>
+  </body>
+</html>
+

@@ -1,0 +1,46 @@
+<%
+  const title = "Posts — PMC Anaesthesia";
+  const active = "posts";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Updates</div>
+        <h1 class="h1">Posts</h1>
+        <p class="sub">News, highlights, department activities, and announcements.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="grid">
+        <% posts.forEach(p => { %>
+          <div class="item">
+            <% if (p.cover_image_path || p.video_path) { %>
+              <div class="media" style="margin-bottom:12px">
+                <% if (p.cover_image_path) { %>
+                  <img src="<%= p.cover_image_path %>" alt="<%= p.title %>" />
+                <% } else { %>
+                  <video src="<%= p.video_path %>" controls></video>
+                <% } %>
+              </div>
+            <% } %>
+            <div class="pill"><%= p.published_at ? new Date(p.published_at).toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }) : '' %></div>
+            <h3 style="margin-top:10px"><a href="/posts/<%= p.slug %>"><%= p.title %></a></h3>
+            <div class="small"><%= p.excerpt || "" %></div>
+          </div>
+        <% }) %>
+      </div>
+      <% if (posts.length === 0) { %>
+        <div class="card pad">
+          <div class="small">No posts yet. Admin can add posts from the dashboard.</div>
+        </div>
+      <% } %>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

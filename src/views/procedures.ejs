@@ -1,0 +1,56 @@
+<%
+  const title = "Procedures — PMC Anaesthesia";
+  const active = "procedures";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Clinical</div>
+        <h1 class="h1">Procedures</h1>
+        <p class="sub">Clinical procedures, protocols, and key techniques used by the department.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="grid">
+        <% procedures.forEach(p => { %>
+          <div class="item">
+            <% if (p.photo_path || p.video_path) { %>
+              <div class="media" style="margin-bottom:12px">
+                <% if (p.photo_path) { %>
+                  <img src="<%= p.photo_path %>" alt="<%= p.title %>" />
+                <% } else { %>
+                  <video src="<%= p.video_path %>" controls></video>
+                <% } %>
+              </div>
+            <% } %>
+            <h3><%= p.title %></h3>
+            <% if (p.summary) { %>
+              <div class="small" style="margin-top:10px"><%= p.summary %></div>
+            <% } %>
+            <% if (p.details) { %>
+              <div class="small" style="margin-top:10px; white-space:pre-line"><%= p.details %></div>
+            <% } %>
+            <% if (p.photo_path && p.video_path) { %>
+              <div style="height:12px"></div>
+              <div class="media">
+                <video src="<%= p.video_path %>" controls></video>
+              </div>
+            <% } %>
+          </div>
+        <% }) %>
+      </div>
+      <% if (procedures.length === 0) { %>
+        <div class="card pad">
+          <div class="small">No procedures yet. Admin can add procedures from the dashboard.</div>
+        </div>
+      <% } %>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

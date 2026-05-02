@@ -1,0 +1,36 @@
+<%
+  const title = "Contact — PMC Anaesthesia";
+  const active = "contact";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Find Us</div>
+        <h1 class="h1">Contact the Department</h1>
+        <p class="sub">Popular Medical College & Hospital · Dhaka, Bangladesh — Available 24 hours · 7 days a week</p>
+        <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+          <div class="item">
+            <h3>Email</h3>
+            <div class="small"><a href="mailto:<%= contact.email %>"><%= contact.email %></a></div>
+          </div>
+          <div class="item">
+            <h3>Address</h3>
+            <div class="small" style="white-space:pre-line"><%= contact.address %></div>
+          </div>
+          <div class="item">
+            <h3>Facebook</h3>
+            <div class="small"><a href="<%= contact.facebook %>" target="_blank" rel="noreferrer">Visit page</a></div>
+          </div>
+          <div class="item">
+            <h3>YouTube</h3>
+            <div class="small"><a href="<%= contact.youtube %>" target="_blank" rel="noreferrer">Visit channel</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

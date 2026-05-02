@@ -1,0 +1,218 @@
+<%
+  const title = "Department of Anaesthesiology — Popular Medical College & Hospital";
+  const active = "home";
+  const featureItems = [
+    { title: "24/7 Critical Care", description: "Continuous support from anesthesia and ICU teams for surgical and emergency care." },
+    { title: "Advanced Procedures", description: "Ultrasound-guided blocks, airway safety and perioperative monitoring with modern protocols." },
+    { title: "Faculty-led Training", description: "Academic excellence and hands-on mentoring for students and trainee doctors." },
+  ];
+%>
+<%- include("partials/header", { title, active }) %>
+
+<section class="hero hero-modern" <% if (latestPost && latestPost.cover_image_path) { %>style="--hero-bg: url('<%= latestPost.cover_image_path %>');"<% } %>>
+  <div class="slider">
+    <div class="slider-track">
+      <% latestPosts.forEach((post) => { %>
+        <div class="slide" style="background-image:url('<%= post.cover_image_path || '/static/hero-placeholder.svg' %>');">
+          <div class="slide-overlay"></div>
+          <div class="slide-content">
+            <div class="slide-tag">Latest post</div>
+            <h3 class="slide-title"><a href="/posts/<%= post.slug %>"><%= post.title %></a></h3>
+            <p class="slide-sub"><%= post.excerpt || '' %></p>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+  <div class="container hero-grid" style="display:none">
+    <div>
+      <h1 class="h1">Future-ready care with precision, comfort and safety at every stage.</h1>
+      <p class="sub">Popular Medical College & Hospital Department of Anaesthesia combines modern technique, 24/7 response and compassionate support for surgery, pain management and ICU care.</p>
+
+      <div style="display:flex; flex-wrap:wrap; gap:14px; margin-top:18px">
+        <a class="btn primary" href="/contact">Contact the team</a>
+        <a class="btn secondary" href="/about">Learn about us</a>
+      </div>
+    </div>
+
+    <div class="card pad reveal" style="background: rgba(10,18,34,.94); border:1px solid rgba(79,244,255,.14);">
+      <div class="kicker">Featured update</div>
+      <% if (latestPost) { %>
+        <h2 class="slide-title"><a href="/posts/<%= latestPost.slug %>" style="color:inherit; text-decoration:none"><%= latestPost.title %></a></h2>
+        <div class="meta" style="margin-top:10px"><%= latestPost.published_at ? new Date(latestPost.published_at).toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }) : '' %></div>
+        <p class="sub" style="margin-top:16px; color: rgba(233,245,255,.82);"><%= latestPost.excerpt || "Read the latest department update." %></p>
+        <div style="margin-top:22px; display:flex; gap:12px; flex-wrap:wrap">
+          <a class="btn secondary" href="/posts/<%= latestPost.slug %>">Read article</a>
+        </div>
+      <% } else { %>
+        <h2 class="slide-title">Stay informed with our latest news</h2>
+        <p class="sub" style="margin-top:16px; color: rgba(233,245,255,.82);">Register updates and check our notices for announcements, research and events.</p>
+        <div style="margin-top:22px; display:flex; gap:12px; flex-wrap:wrap">
+          <a class="btn secondary" href="/notices">View notices</a>
+          <a class="btn" href="/publications">View publications</a>
+        </div>
+      <% } %>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="grid">
+      <% featureItems.forEach((item) => { %>
+        <div class="item reveal">
+          <h3><%= item.title %></h3>
+          <p class="small"><%= item.description %></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="banner reveal">
+      <div class="banner-inner">
+        <div>
+          <div class="pill">Department highlights</div>
+          <div style="height:10px"></div>
+          <div class="banner-title">A modern care experience with trusted clinical leadership.</div>
+          <p class="small" style="margin-top:12px; max-width:62ch; color: rgba(233,245,255,.88);">Our team supports patient safety through guided anesthesia techniques, continuous monitoring and compassionate recovery planning.</p>
+        </div>
+        <div class="banner-actions">
+          <a class="btn secondary" href="/faculty">Meet our doctors</a>
+          <a class="btn primary" href="/procedures">Explore procedures</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section doctor-showcase">
+  <div class="container">
+    <div class="doctor-showcase-inner">
+      <div class="doctor-showcase-copy reveal">
+        <div class="pill">Meet our doctors</div>
+        <h2>Meet our doctors: Experts you can trust.</h2>
+      </div>
+      <div class="doctor-scroll">
+        <% if (doctors && doctors.length) { %>
+          <% doctors.forEach((doc) => { %>
+            <article class="doctor-card reveal">
+              <div class="doctor-photo">
+                <% if (doc.photo_path) { %>
+                  <img src="<%= doc.photo_path %>" alt="<%= doc.name %>" />
+                <% } else { %>
+                  <div class="doctor-fallback"><span>DR</span></div>
+                <% } %>
+              </div>
+              <div class="doctor-card-content">
+                <h3><%= doc.name %></h3>
+                <div class="meta"><%= doc.title || doc.role || "Faculty Consultant" %></div>
+                <div class="doctor-info"><%= doc.degrees || "" %><%= doc.role ? " · " + doc.role : "" %></div>
+                <div class="doctor-socials">
+                  <a href="#" aria-label="Facebook">f</a>
+                  <a href="#" aria-label="LinkedIn">in</a>
+                  <a href="#" aria-label="Twitter">x</a>
+                  <a href="#" aria-label="Google">g+</a>
+                </div>
+              </div>
+            </article>
+          <% }) %>
+        <% } else { %>
+          <div class="small">Doctor profiles will appear here once faculty data is available.</div>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Latest updates</h2>
+    <div class="grid">
+      <div class="item reveal">
+        <div class="pill">Publication</div>
+        <% if (latestPublication) { %>
+          <h3 style="margin-top:10px"><a href="/publications"><%= latestPublication.title %></a></h3>
+          <div class="meta"><%= latestPublication.year || "" %> <%= latestPublication.journal ? "· " + latestPublication.journal : "" %></div>
+          <p class="small" style="margin-top:10px"><%= latestPublication.authors || "" %></p>
+        <% } else { %>
+          <h3 style="margin-top:10px">No publications yet</h3>
+          <p class="small">Publish new research and clinical reports from the admin panel.</p>
+        <% } %>
+      </div>
+      <div class="item reveal">
+        <div class="pill">Notice</div>
+        <% if (latestNotice) { %>
+          <h3 style="margin-top:10px"><a href="/notices"><%= latestNotice.title %></a></h3>
+          <div class="meta"><%= latestNotice.published_at ? new Date(latestNotice.published_at).toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }) : '' %></div>
+          <p class="small" style="margin-top:10px"><%= (latestNotice.body || "").slice(0, 160) %><%= (latestNotice.body || "").length > 160 ? "…" : "" %></p>
+        <% } else { %>
+          <h3 style="margin-top:10px">No notices yet</h3>
+          <p class="small">Important announcements appear here when posted by the admin.</p>
+        <% } %>
+      </div>
+      <div class="item reveal">
+        <div class="pill">News</div>
+        <% if (latestPost) { %>
+          <h3 style="margin-top:10px"><a href="/posts/<%= latestPost.slug %>"><%= latestPost.title %></a></h3>
+          <div class="meta"><%= latestPost.published_at ? new Date(latestPost.published_at).toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }) : '' %></div>
+          <p class="small" style="margin-top:10px"><%= latestPost.excerpt || "" %></p>
+        <% } else { %>
+          <h3 style="margin-top:10px">No posts yet</h3>
+          <p class="small">Latest updates and department news are shown here.</p>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="card pad reveal" style="background: rgba(6, 12, 26, .96);">
+      <div class="newsletter-end">
+        <div>
+          <h2 style="margin:0 0 10px"><span class="stay-connected-text">Stay connected</span><span class="stay-connected-dot">.</span></h2>
+          <p class="newsletter-copy" style="max-width: 600px;">Subscribe for email updates from the Department of Anaesthesia and receive notices, publications, and service announcements directly in your inbox.</p>
+        </div>
+        <form class="inline" method="post" action="/newsletter/subscribe" style="min-width:min(520px, 100%)">
+          <div style="flex:1 1 240px">
+            <input name="email" type="email" placeholder="your@email.com" required />
+          </div>
+          <button class="btn primary" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  (function () {
+    const items = document.querySelectorAll(".reveal");
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add("in");
+        });
+      },
+      { threshold: 0.15 }
+    );
+    items.forEach((el) => io.observe(el));
+
+    const sliderTrack = document.querySelector('.slider-track');
+    const slides = document.querySelectorAll('.slider .slide');
+    if (sliderTrack && slides.length > 1) {
+      let currentIndex = 0;
+      const slideCount = slides.length;
+      const moveSlider = () => {
+        currentIndex = (currentIndex + 1) % slideCount;
+        sliderTrack.style.transform = `translateX(-${currentIndex * 100}%)`;
+      };
+      setInterval(moveSlider, 4500);
+    }
+  })();
+</script>
+
+<%- include("partials/footer") %>
+

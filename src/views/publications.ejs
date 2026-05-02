@@ -1,0 +1,46 @@
+<%
+  const title = "Publications — PMC Anaesthesia";
+  const active = "publications";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Research</div>
+        <h1 class="h1">Publications</h1>
+        <p class="sub">Academic contributions and scholarly work from our department.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="grid">
+        <% publications.forEach(p => { %>
+          <div class="item">
+            <div class="pill"><%= p.year || "Publication" %></div>
+            <h3 style="margin-top:10px"><%= p.title %></h3>
+            <div class="small"><%= p.authors || "" %></div>
+            <div class="meta"><%= p.journal || "" %></div>
+            <div style="margin-top:10px; display:flex; gap:10px; flex-wrap:wrap">
+              <% if (p.link) { %>
+                <a class="btn" href="<%= p.link %>" target="_blank" rel="noreferrer">Link</a>
+              <% } %>
+              <% if (p.pdf_path) { %>
+                <a class="btn primary" href="<%= p.pdf_path %>" target="_blank" rel="noreferrer">PDF</a>
+              <% } %>
+            </div>
+          </div>
+        <% }) %>
+      </div>
+      <% if (publications.length === 0) { %>
+        <div class="card pad">
+          <div class="small">No publications yet. Admin can add publications from the dashboard.</div>
+        </div>
+      <% } %>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

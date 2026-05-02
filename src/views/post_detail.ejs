@@ -1,0 +1,42 @@
+<%
+  const title = post.title + " — PMC Anaesthesia";
+  const active = "posts";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="pill"><%= post.published_at ? new Date(post.published_at).toLocaleDateString('en-GB', { day:'numeric', month:'short', year:'numeric' }) : '' %></div>
+        <h1 class="h1" style="margin-top:12px"><%= post.title %></h1>
+        <% if (post.excerpt) { %>
+          <p class="sub"><%= post.excerpt %></p>
+        <% } %>
+
+        <% if (post.cover_image_path) { %>
+          <div class="media" style="margin-top:12px">
+            <img src="<%= post.cover_image_path %>" alt="<%= post.title %>" />
+          </div>
+        <% } %>
+        <% if (!post.cover_image_path && post.video_path) { %>
+          <div class="media" style="margin-top:12px">
+            <video src="<%= post.video_path %>" controls></video>
+          </div>
+        <% } %>
+
+        <div style="height:14px"></div>
+        <div class="small" style="white-space:pre-line"><%= post.body || "" %></div>
+        <% if (post.cover_image_path && post.video_path) { %>
+          <div style="height:14px"></div>
+          <div class="media">
+            <video src="<%= post.video_path %>" controls></video>
+          </div>
+        <% } %>
+        <div style="height:14px"></div>
+        <a class="btn" href="/posts">Back to posts</a>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+

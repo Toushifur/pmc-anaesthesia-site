@@ -1,0 +1,28 @@
+<%
+  const title = "About — PMC Anaesthesia";
+  const active = "about";
+%>
+<%- include("partials/header", { title, active }) %>
+
+  <section class="hero">
+    <div class="container">
+      <div class="card pad">
+        <div class="kicker">Established · Dhaka · Bangladesh</div>
+        <h1 class="h1"><%= settings.about_title || 'About the Department' %></h1>
+        <p class="sub"><%= settings.about_subtext || 'The Department of Anaesthesia, Analgesia & Critical Care Medicine at Popular Medical College & Hospital delivers safe, effective, and compassionate perioperative and critical care across all surgical specialties — from routine procedures to complex interventions.' %></p>
+        <div class="grid" style="grid-template-columns:repeat(2,1fr)">
+          <div class="item">
+            <h3><%= settings.about_feature_1_title || 'Clinical Excellence' %></h3>
+            <div class="small"><%= settings.about_feature_1_text || 'Evidence-based protocols, vigilant monitoring, and continuous quality improvement.' %></div>
+          </div>
+          <div class="item">
+            <h3><%= settings.about_feature_2_title || 'Training & Innovation' %></h3>
+            <div class="small"><%= settings.about_feature_2_text || 'Ultrasound-guided regional techniques, structured teaching, and skill development for future specialists.' %></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<%- include("partials/footer") %>
+
